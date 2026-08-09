@@ -1,4 +1,4 @@
-# PW-P-LAB-048863 — API Gestão de Filmes 🎬
+# API Gestão de Filmes 🎬
 
 API REST para gestão de filmes, desenvolvida com Node.js, Express e Prisma ORM com SQLite.
 
